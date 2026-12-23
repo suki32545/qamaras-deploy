@@ -1,0 +1,1 @@
+Placeholder — replace /public/logo-white.png with the actual logo file.

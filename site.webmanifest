@@ -1,0 +1,15 @@
+{
+  "name": "Qamaras Apartments — Guest Guide",
+  "short_name": "Qamaras",
+  "description": "Your in-room guest guide at Qamaras Apartments, Bantry Bay — Wi-Fi, check-in, and the best of Sea Point.",
+  "start_url": "/guide",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A1428",
+  "theme_color": "#0A1428",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

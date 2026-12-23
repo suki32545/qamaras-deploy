@@ -1,0 +1,1 @@
+import{ot as e}from"./index-Hd133j_-.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import{it as e,rt as t}from"./index-Hd133j_-.js";async function n(e){return t(`public.php`,{action:`wifi`,slug:e})}async function r(){return t(`admin.php`,{action:`wifi_all`})}async function i(t,n){return e(`admin.php`,{action:`wifi_set`},{slug:t,...n})}export{i as n,n as r,r as t};

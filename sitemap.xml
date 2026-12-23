@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://qamaras.co.za/</loc><priority>1.0</priority></url>
+  <url><loc>https://qamaras.co.za/apartments</loc><priority>0.9</priority></url>
+  <url><loc>https://qamaras.co.za/apartments/apartment-1</loc></url>
+  <url><loc>https://qamaras.co.za/apartments/apartment-2</loc></url>
+  <url><loc>https://qamaras.co.za/apartments/apartment-3</loc></url>
+  <url><loc>https://qamaras.co.za/apartments/apartment-4</loc></url>
+  <url><loc>https://qamaras.co.za/book</loc><priority>0.9</priority></url>
+  <url><loc>https://qamaras.co.za/explore</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/traveller-tools</loc><priority>0.7</priority></url>
+  <url><loc>https://qamaras.co.za/guide</loc></url>
+  <url><loc>https://qamaras.co.za/about</loc></url>
+  <url><loc>https://qamaras.co.za/contact</loc></url>
+  <url><loc>https://qamaras.co.za/house-rules</loc></url>
+  <url><loc>https://qamaras.co.za/cape-town</loc><priority>0.9</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/atlantic-seaboard</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/beaches</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/walks-and-hikes</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/steps-and-short-climbs</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/table-mountain</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/gordons-bay</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/cape-point-and-peninsula</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/mosques-and-places-of-worship</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/museums-and-galleries</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/first-thursdays</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/halaal-food-and-markets</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/day-trips-and-winelands</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/itineraries</loc><priority>0.8</priority></url>
+  <url><loc>https://qamaras.co.za/cape-town/getting-around-and-safety</loc><priority>0.8</priority></url>
+</urlset>

@@ -1,0 +1,1 @@
+import{Ht as e,Kt as t,lt as n}from"./index-Hd133j_-.js";var r=t(),i=()=>r.jsx(n,{children:r.jsx(e,{})});export{i as component};

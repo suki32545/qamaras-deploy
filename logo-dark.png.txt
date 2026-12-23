@@ -1,0 +1,1 @@
+Placeholder — replace /public/logo-dark.png with the actual logo file.

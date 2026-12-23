@@ -1,4 +1,4 @@
 ---
 deployment:
   tasks:
-    - /bin/tar --exclude=./.git --exclude=./.cpanel.yml --exclude=./.gitignore -cf - . | /bin/tar -xf - -C /home/ojkcgzdd/qamaras.co.za/
+    - /bin/tar --exclude=./.git --exclude=./.cpanel.yml --exclude=./.gitignore -cf - . | /bin/tar --no-overwrite-dir -xf - -C /home/ojkcgzdd/qamaras.co.za/

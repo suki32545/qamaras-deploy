@@ -1,1 +1,0 @@
-import{$t as e,Yt as t,gt as n}from"./index-BCOOe2_S.js";var r=e(),i=()=>r.jsx(n,{children:r.jsx(t,{})});export{i as component};

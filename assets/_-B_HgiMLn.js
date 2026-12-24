@@ -1,1 +1,0 @@
-import{pt as e}from"./index-BuBHVDaw.js";var t=e;export{t as component};

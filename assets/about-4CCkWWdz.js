@@ -1,1 +1,0 @@
-import{$t as e,gt as t,ht as n}from"./index-BuBHVDaw.js";var r=e(),i=()=>r.jsx(t,{children:r.jsx(n,{eyebrow:`Our Story`,title:`Moonlight on the Atlantic`,description:`The story of Qamaras — coming soon.`})});export{i as component};

@@ -1,1 +1,0 @@
-import{Kt as e}from"./index-Hd133j_-.js";var t=e(),n=({error:e})=>t.jsx(`div`,{className:`pt-40 pb-32 text-center`,style:{backgroundColor:`var(--midnight)`,color:`var(--moon-silver)`},children:t.jsx(`h1`,{className:`text-2xl`,children:e.message})});export{n as errorComponent};

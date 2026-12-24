@@ -1,0 +1,1 @@
+import{t as e}from"./StayApp-B32CYwZb.js";import{$t as t,j as n}from"./index-IMfcINSO.js";var r=t();function i(){let{ten:t}=n.useSearch();return r.jsx(e,{aptNumber:2,tenant:t??``})}export{i as component};

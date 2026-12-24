@@ -1,1 +1,0 @@
-import{Xt as e,_t as t,en as n}from"./index-tQScFztM.js";var r=n(),i=()=>r.jsx(t,{children:r.jsx(e,{})});export{i as component};

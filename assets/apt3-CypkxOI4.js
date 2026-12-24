@@ -1,0 +1,1 @@
+import{t as e}from"./StayApp-BmC0TP5q.js";import{A as t,en as n}from"./index-3nH0Tuiy.js";var r=n();function i(){let{ten:n,qasr:i}=t.useSearch();return r.jsx(e,{aptNumber:3,tenant:n??``,qasr:!!i})}export{i as component};

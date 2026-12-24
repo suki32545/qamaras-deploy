@@ -1,1 +1,0 @@
-import{en as e}from"./index-tQScFztM.js";var t=e(),n=()=>t.jsx(`div`,{className:`pt-40 pb-32 text-center`,style:{backgroundColor:`var(--midnight)`,color:`var(--moon-silver)`},children:t.jsx(`h1`,{className:`text-2xl`,children:`Apartment not found`})});export{n as notFoundComponent};

@@ -1,1 +1,0 @@
-import{$t as e,p as t,s as n}from"./index-Bc4cIYg8.js";var r=e();function i(){let{slug:e}=n.useParams();return r.jsx(t,{slug:e})}export{i as component};

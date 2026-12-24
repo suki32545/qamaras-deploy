@@ -1,0 +1,1 @@
+import{pt as e}from"./index-CWLi4Nsn.js";var t=e;export{t as component};

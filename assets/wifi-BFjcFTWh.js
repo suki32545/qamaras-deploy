@@ -1,0 +1,1 @@
+import{dt as e,ft as t}from"./index-Dm2cSmxq.js";async function n(t){return e(`public.php`,{action:`wifi`,slug:t})}async function r(){return e(`admin.php`,{action:`wifi_all`})}async function i(e,n){return t(`admin.php`,{action:`wifi_set`},{slug:e,...n})}export{i as n,n as r,r as t};

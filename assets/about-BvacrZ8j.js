@@ -1,0 +1,1 @@
+import{_t as e,en as t,gt as n}from"./index-B0EJvfz0.js";var r=t(),i=()=>r.jsx(e,{children:r.jsx(n,{eyebrow:`Our Story`,title:`Moonlight on the Atlantic`,description:`The story of Qamaras — coming soon.`})});export{i as component};
